@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hello there, I'm TealAurora78 🌿
 
-<!--
-**TealAurora78/TealAurora78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Swift & iOS
 
-Here are some ideas to get you started:
+I'm a researcher. Stay curious. Writing from Raleigh.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🎯 Interested in developer tooling and type systems
+- 🗣️ Learning Finnish & Vietnamese
+- 🌱 Learning Spanish and Danish
+- 🔭 Currently building a small CLI tool
+
+## Right now
+
+- 🧪 Exploring Linux
+- 📚 Learning R and Java
+- 🔨 Building a self-hosted dashboard
+
+## Toolbox
+
+- Julia
+- TypeScript
+- SQL
+- Rust & Linux
+- Go & Docker
